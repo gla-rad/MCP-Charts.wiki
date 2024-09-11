@@ -1,6 +1,6 @@
 ## Introduction
 
-During the proceeding of the 2nd Joint IALA/IHO Workshop on S-100/S-200, Working Group 2 identified and recommended the need for a federated identity management and service discovery solution to support future maritime services. This is necessary for future e-Navigation services to be realized for communication between the relevant authorities, but also allowing secure bi-directional data communication between shore and the ECDIS.
+During the proceeding of the 2nd Joint IALA/IHO Workshop on S-100/S-200, Working Group 2 identified and recommended the need for a federated identity management and service discovery solution to support future maritime services. This is necessary for future e-Navigation services to be realized between the relevant authorities, but also allowing secure bi-directional data communication between shore and the ECDIS.
 
 ## Description of the Problem
 
@@ -10,7 +10,7 @@ A suitable platform that is able to provide the aforementioned benefits, is the 
 
 The [Member State] invites [IALA/IHO] to review the relevant MCP documentation, as provided by IALA and the MCP Consortium such as [G-1161](https://raw.githubusercontent.com/IALAPublications/Guidelines/main/G1161%20Ed1.1%20Evaluation%20of%20Platforms%20for%20the%20Provision%20of%20Maritime%20Services%20June%202021.pdf). In addition [IALA/IHO] is invited to establish and maintain, for the purposes of further development and testing, a prototype instance of the MCP platform.
 
-The reference  implementation of theMCP platform is completely opensource and free to use and can be found in the relevanat Github repositories:
+The reference  implementation of the MCP platform is completely opensource and free to use and can be found in the relevanat Github repositories:
 
 * [https://github.com/maritimeconnectivity](https://github.com/maritimeconnectivity)
 
