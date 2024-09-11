@@ -4,7 +4,7 @@ During the proceeding of the 2nd Joint IALA/IHO Workshop on S-100/S-200, Working
 
 ## Description of the Problem
 
-A suitable platform that is able to provide the aforementioned benefits, is the Maritime Connectivity Plarform (MCP), also supported by IALA. Up to this point however, there is no internationally recognized test-bed implementation which can be used utilised by IHO and IALA member states, as well as equipment manufacturers, to facilitate the testing of the new S-100 services currently being development, or access the compliance the necessary equipment.
+A suitable platform that is able to provide the aforementioned benefits, is the Maritime Connectivity Plarform (MCP), recently endorsed by IALA. Up to this point however, there is no internationally recognized test-bed implementation which can be used utilized by both IALA and IHO member states, as well as equipment manufacturers, to facilitate the development and testing of new S-100 services, or access the compliance the necessary equipment.
 
 ## Proposal
 
