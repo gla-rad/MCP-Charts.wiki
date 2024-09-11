@@ -10,9 +10,13 @@ A suitable platform that is able to provide the aforementioned benefits, is the 
 
 The [Member State] invites [IALA/IHO] to review the relevant MCP documentation, as provided by IALA and the MCP Consortium such as [G-1161](https://raw.githubusercontent.com/IALAPublications/Guidelines/main/G1161%20Ed1.1%20Evaluation%20of%20Platforms%20for%20the%20Provision%20of%20Maritime%20Services%20June%202021.pdf). In addition [IALA/IHO] is invited to establish and maintain, for the purposes of further development and testing, a prototype instance of the MCP platform.
 
-The most direct method is the Kubernetes Helm script deployment available in this online location:
+The reference  implementation of theMCP platform is completely opensource and free to use and can be found in the relevanat Github repositories:
+
+* [https://github.com/maritimeconnectivity]
+
+The most direct deployment method is the Kubernetes Helm script available in this online location:
 
 * [https://artifacthub.io/packages/helm/mcp-charts/mcp]
 
-The software has been developed by the *Digital Incubator Initiative* and is currently maintained by the [GLA Research & Development Directorate (GRAD)](https://www.gla-rad.org/). Any alternative methodology and/or implementation however, can be utilized, as long as it conforms to the relevant IALA guidelines.
+The software has been developed by the [Digital Incubator Initiative](https://digitalincubator.maritimeconnectivity.net/) and is currently maintained by the [GLA Research & Development Directorate (GRAD)](https://www.gla-rad.org/). Any alternative methodology and/or implementation however, can be utilized, as long as it conforms to the relevant IALA guidelines.
 
