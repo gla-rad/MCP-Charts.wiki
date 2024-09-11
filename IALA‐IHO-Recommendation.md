@@ -1,6 +1,6 @@
 = Introduction =
 
-During the proceeding of the 2nd Joint IALA/IHO Workshop on S-100/S-200, Working Group 2 identified and recommended the need for a federated identity management and service discovery solution to support future maritime services. This will allow future e-Navigation services to be realized for communication between the relevant authorities, but also allowing secure bi-directional data communication between shore and the ECDIS.
+During the proceeding of the 2nd Joint IALA/IHO Workshop on S-100/S-200, Working Group 2 identified and recommended the need for a federated identity management and service discovery solution to support future maritime services. This is necessary for future e-Navigation services to be realized for communication between the relevant authorities, but also allowing secure bi-directional data communication between shore and the ECDIS.
 
 = Description of the Problem =
 
