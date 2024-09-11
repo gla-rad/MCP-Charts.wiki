@@ -12,11 +12,11 @@ The [Member State] invites [IALA/IHO] to review the relevant MCP documentation, 
 
 The reference  implementation of theMCP platform is completely opensource and free to use and can be found in the relevanat Github repositories:
 
-* [https://github.com/maritimeconnectivity]
+* [https://github.com/maritimeconnectivity](https://github.com/maritimeconnectivity)
 
 The most direct deployment method is the Kubernetes Helm script available in this online location:
 
-* [https://artifacthub.io/packages/helm/mcp-charts/mcp]
+* [https://artifacthub.io/packages/helm/mcp-charts/mcp](https://artifacthub.io/packages/helm/mcp-charts/mcp)
 
 The software has been developed by the [Digital Incubator Initiative](https://digitalincubator.maritimeconnectivity.net/) and is currently maintained by the [GLA Research & Development Directorate (GRAD)](https://www.gla-rad.org/). Any alternative methodology and/or implementation however, can be utilized, as long as it conforms to the relevant IALA guidelines.
 
