@@ -14,7 +14,7 @@ The prototype of the reference implementation of the MCP platform is completely 
 
 * [https://github.com/maritimeconnectivity](https://github.com/maritimeconnectivity)
 
-The MCP platform has been developed and is governed by the Maritime Connectivity Platform Consurtium (MCC). A [public demonstrator environment](https://maritimeconnectivity.net/testbed-reference-implementation) is already made available, hosted by the [Korea Research Institute of Ships and Ocean Engineering (KRISO)](https://kriso.re.kr/).
+The MCP platform has been developed and is governed by the Maritime Connectivity Platform Consortium (MCC). A [public demonstrator environment](https://maritimeconnectivity.net/testbed-reference-implementation) is already made available, hosted by members of the MCC.
 
 The most direct deployment method is the Kubernetes Helm script available in this online location:
 
